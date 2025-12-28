@@ -1,0 +1,6 @@
+flet
+flet_video
+google-genai
+google-api-python-client
+python-dotenv
+requests
